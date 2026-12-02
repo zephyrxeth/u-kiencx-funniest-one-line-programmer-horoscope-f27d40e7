@@ -1,2 +1,2 @@
-print("Mercury in retrograde, your main branch also in retrograde, Mercury recovers Friday, your rebase does not.")
+print("the planets are in retrograde, and so is the team\'s main branch; the planets recover by Friday, the branch history does not.")
 # end
